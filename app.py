@@ -85,7 +85,7 @@ CLAN_HISTORY_FILE = os.path.join(DATA_DIR, "clan_history.json")
 USERS_FILE = os.path.join(DATA_DIR, "users.json")
 NOTICES_FILE = os.path.join(DATA_DIR, "notices.json")
 TEAMS_DIR = os.path.join(DATA_DIR, "teams")
-TEMPLATES_DIR = os.path.join(CURRENT_DIR, "templates")
+TEMPLATES_DIR = CURRENT_DIR
 ASSETS_DIR = os.path.join(CURRENT_DIR, "assets")
 
 os.makedirs(DATA_DIR, exist_ok=True)
